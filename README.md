@@ -54,7 +54,6 @@ pip install torch numpy pandas netCDF4 matplotlib
    - For full training data, follow the official [GraphCast tutorial](https://github.com/google-deepmind/graphcast)
    - Generate forecasts using ERA5 initial conditions
    - Place output NetCDF files in `Data/GraphCast/`
-   - Expected format: `prediction_40step_YYYYMMDDHH.nc`
 
 2. **Prepare Your Observation Data** (required for training):
    - **Option A**: Use CLDAS data (obtain from China Meteorological Administration)
