@@ -1,0 +1,182 @@
+# SynQPF-Net .gitignore
+
+# ============================================================================
+# Data Files (too large for Git / Restricted Distribution)
+# ============================================================================
+# CLDAS observation data (restricted - cannot be redistributed)
+Data/Obs/
+Obs_npy/
+Obs_slice/
+Train_data/Obs_merge/
+
+# Label data derived from CLDAS (restricted)
+Label_npy/
+Train_data/Label_merge/
+
+# GraphCast original data (too large - 26GB)
+Data/GraphCast/*.nc
+
+# GraphCast processed data (too large)
+Graphcast_slice/
+Train_data/GraphCast_merge/
+
+# Keep sample GraphCast slice data (small - ~5MB)
+# Graphcast_npy/ - NOT excluded, kept for demonstration
+
+# ============================================================================
+# Model Checkpoints and Training Outputs (NOT included in repository)
+# ============================================================================
+# All model files excluded - users must train their own models
+*.pth
+best_model/
+best model/
+*_model.pth
+*_epoch_*.pth
+*.ckpt
+*.pt
+
+# Training outputs
+training_curves.png
+data_visualization.png
+*_evaluation_results.json
+test_evaluation_results.json
+
+# ============================================================================
+# Python
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================================
+# Logs and Databases
+# ============================================================================
+*.log
+preprocessing.log
+*.sql
+*.sqlite
+*.db
+
+# ============================================================================
+# IDE and Editor Files
+# ============================================================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# OS Files
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# Keep empty directories with .gitkeep
+!.gitkeep
+

@@ -1,0 +1,38 @@
+# SynQPF-Net Requirements
+# Python 3.7+
+
+# Deep Learning Framework
+torch>=1.8.0
+torchvision>=0.9.0
+
+# Data Processing
+numpy>=1.19.0
+pandas>=1.2.0
+
+# NetCDF File Processing
+netCDF4>=1.5.0
+
+# Visualization
+matplotlib>=3.3.0
+
+# Optional but Recommended
+# ========================
+
+# For better progress tracking
+tqdm>=4.60.0
+
+# For scientific computing
+scipy>=1.6.0
+
+# For data loading optimization
+h5py>=3.1.0
+
+# For reproducibility
+# tensorboard>=2.5.0
+
+# Development Tools (optional)
+# =============================
+# pytest>=6.2.0
+# black>=21.0
+# flake8>=3.9.0
+
